@@ -27,4 +27,4 @@
 # References 
 * [References][ref]
 
-[ref]: https://github.com/nicholaslamon/CNCS_Capstone
+[ref]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/References
