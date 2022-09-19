@@ -23,3 +23,8 @@
 [usermanual]: https://github.com/myproject/wiki/User-manual
 [Sprint4]:
 [demo]:
+
+# References 
+* [References][ref]
+
+[ref]: https://github.com/nicholaslamon/CNCS_Capstone
