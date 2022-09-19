@@ -1,13 +1,13 @@
 # Implementation (CCC412)
 * [Sprint 1][s1]
 * [Sprint 2][s2]
-* [Sprint 3][s1]
+* [Sprint 3][s3]
 * [Sprint 4][s1]
 * [Capstone Demonstration][s1]
 
 [s1]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1
 [s2]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-2
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[s3]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-3
 
 # Design (CCC410)
 * [Topic Ideas][home1]
