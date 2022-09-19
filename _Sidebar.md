@@ -12,13 +12,13 @@
 [demo]:
 
 # Design (CCC410)
-* [Topic Ideas][home]
+* [Topic Ideas][home1]
 * [Design Project 1][techdocs]
 * [Design Project 2][usermanual]
 * [Weekly Notes and Reflections][home]
 * [Capstone Topic][home]
 
-[home]: https://github.com/myproject/wiki/Home
+[home1]: https://github.com/nicholaslamon/CNCS_Capstone
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
 [Sprint4]:
