@@ -8,8 +8,6 @@
 [home]: https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
-[Sprint4]:
-[demo]:
 
 # Design (CCC410)
 * [Topic Ideas][home1]
@@ -21,8 +19,6 @@
 [home1]: https://github.com/nicholaslamon/CNCS_Capstone
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
-[Sprint4]:
-[demo]:
 
 # References 
 * [References][ref]
