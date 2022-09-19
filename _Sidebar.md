@@ -14,13 +14,13 @@
 # Design (CCC410)
 * [Topic Ideas][home1]
 * [Design Project 1][dp1]
-* [Design Project 2][usermanual]
+* [Design Project 2][dp2]
 * [Weekly Notes and Reflections][home1]
 * [Capstone Topic][home1]
 
 [home1]: https://github.com/nicholaslamon/CNCS_Capstone
 [dp1]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Project-Idea-1
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[dp2]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Project-Idea-2
 
 # References 
 * [References][ref]
