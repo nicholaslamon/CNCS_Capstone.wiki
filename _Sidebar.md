@@ -1,11 +1,11 @@
 # Implementation (CCC412)
-* [Sprint 1][home]
+* [Sprint 1][s1]
 * [Sprint 2][techdocs]
 * [Sprint 3][usermanual]
 * [Sprint 4][home]
 * [Capstone Demonstration][home]
 
-[home]: https://github.com/myproject/wiki/Home
+[s1]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
 
