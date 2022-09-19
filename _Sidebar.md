@@ -1,6 +1,6 @@
 # Implementation (CCC412)
 * [Sprint 1][s1]
-* [Sprint 2][s1]
+* [Sprint 2][s2]
 * [Sprint 3][s1]
 * [Sprint 4][s1]
 * [Capstone Demonstration][s1]
