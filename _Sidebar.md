@@ -15,12 +15,13 @@
 * [Topic Ideas][home1]
 * [Design Project 1][dp1]
 * [Design Project 2][dp2]
-* [Weekly Notes and Reflections][home1]
+* [Weekly Notes and Reflections][weekly]
 * [Capstone Topic][home1]
 
 [home1]: https://github.com/nicholaslamon/CNCS_Capstone
 [dp1]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Project-Idea-1
 [dp2]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Project-Idea-2
+[weekly]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Weekly-Notes-and-Reflections
 
 # References 
 * [References][ref]
