@@ -1,1 +1,1 @@
-Sprint 1 Place holder
+Sprint 1 Placeholder
