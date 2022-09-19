@@ -15,8 +15,8 @@
 * [Topic Ideas][home1]
 * [Design Project 1][techdocs]
 * [Design Project 2][usermanual]
-* [Weekly Notes and Reflections][home]
-* [Capstone Topic][home]
+* [Weekly Notes and Reflections][home1]
+* [Capstone Topic][home1]
 
 [home1]: https://github.com/nicholaslamon/CNCS_Capstone
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
