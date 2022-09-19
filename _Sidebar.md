@@ -6,7 +6,7 @@
 * [Capstone Demonstration][s1]
 
 [s1]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[s2]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-2
 [usermanual]: https://github.com/myproject/wiki/User-manual
 
 # Design (CCC410)
