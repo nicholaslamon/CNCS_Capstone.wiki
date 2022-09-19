@@ -1,9 +1,9 @@
 # Implementation (CCC412)
 * [Sprint 1][s1]
-* [Sprint 2][techdocs]
-* [Sprint 3][usermanual]
-* [Sprint 4][home]
-* [Capstone Demonstration][home]
+* [Sprint 2][s1]
+* [Sprint 3][s1]
+* [Sprint 4][s1]
+* [Capstone Demonstration][s1]
 
 [s1]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
