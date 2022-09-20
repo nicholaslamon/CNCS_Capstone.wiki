@@ -17,9 +17,9 @@ Ubiquiti Cameras:
 
 **A smart lock, preferably by Ubiquiti would allow for seamless use on the other appliances in the ecosystem and can be centrally controlled from the Ubiquiti console.**
 
-Smart Lock (TBA from Unifi)
+Smart Lock (TBA from Unifi):
 
-Key Reader
+Key Reader:
 
 ![ubi key reader](https://user-images.githubusercontent.com/70776282/191359151-35e0757a-8ad4-41cf-9d36-69c6b632a07c.png)
 
@@ -27,9 +27,11 @@ Key Reader
 
 **Again, Ubiquiti has some of the best in industry offerings for home use when it comes to physical security. The Ubiquiti Security Gateway and or the Ubiquiti Cloud Key Gen2 Plus are both good options. They will work well with the rest of the ecosystem and the Cloud Key Gen2 Plus has onboard storage (HDD Drive Slot).**
 
-Ubiquiti Security Gateway
+Ubiquiti Security Gateway:
 
-Ubiquiti Cloud Key Gen2 Plus
+
+Ubiquiti Cloud Key Gen2 Plus:
+
 
 ## Remote Network Access
 
@@ -37,11 +39,7 @@ Ubiquiti Cloud Key Gen2 Plus
 
 ### VPN
 
-Ubiquiti VPN
-
-WireGuard
-
-SoftEther
+Unifi recommends using Teleport, an offspring of Wireguard, which is a standard VPN provided by Unifi within their routers.
 
 ## Media Server for Security Video Playback
 
