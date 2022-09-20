@@ -1,9 +1,9 @@
 
-| First Header  | Second Header |
+|  | Second Header |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
+| 1 | Content Cell  |
+| 2 | Content Cell  |
+| 3 | Content Cell  |
 
 
 Alam, Mohammad, and Biddrup Mallick. “Home.” Tips For Efficiency: Worldly Repository of Knowledge, 27 Apr. 2022, tipsforefficiency.com/ubiquiti-security-system/.
