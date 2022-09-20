@@ -2,10 +2,6 @@ The following is a break-down of the topic
 
 # Mind Map
 
-![image](https://user-images.githubusercontent.com/70775749/191351952-fe045210-41aa-4a57-a6a4-465bc29d0fe8.png)
-
-
-
 # Outline
 
 ## Security Appliances
@@ -14,7 +10,7 @@ The following is a break-down of the topic
 
 Ubiquiti Cameras
 
-![image](https://user-images.githubusercontent.com/70776282/191356764-957543b1-4990-42cc-afa9-d9e1d37c2310.png)
+![ubi camera](https://user-images.githubusercontent.com/70776282/191358036-c11e2142-14da-41d8-8053-00b894b0cfa5.png)
 
 Ring Cameras
 
