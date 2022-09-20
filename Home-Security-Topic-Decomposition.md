@@ -57,10 +57,10 @@ Ubiquiti Dream Machine Router:
 
 ![ubi dream machine](https://user-images.githubusercontent.com/70776282/191361473-bfaea274-cc07-4c61-93b0-4650f5d89d00.png)
 
+### Network Storage
+
+**Due to Unifi's extreme versatility, we will likely be using a NAS for storage that will be remotely accessible via the VPN.**
+
 ### Firewall
 
-Palo Alto 220
-
-PfSense
-
-Ubiquiti Firewall
+**As previously mentioned, the Dream Machine adds Firewall functionality already, however we are entertaining the idea of using another firewall from either Palo Alto or PfSense for an extra layer of security.**
