@@ -14,6 +14,8 @@ The following is a break-down of the topic
 
 Ubiquiti Cameras
 
+![image](https://user-images.githubusercontent.com/70776282/191356764-957543b1-4990-42cc-afa9-d9e1d37c2310.png)
+
 Ring Cameras
 
 ## Access Controls
