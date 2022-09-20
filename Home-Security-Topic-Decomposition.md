@@ -52,7 +52,7 @@ Plex
 
 ## Network Infrastructure
 
-**The part that makes this all work. For this, the Ubiquiti Dream Router will likely be used as the backbone that supports everything else on the network. The router doubles as a Ubiquiti console appliance so a secondary Ubiquiti console device is not needed. The software this comes with will allow for a built in firewall, VPN, and camera function. **
+**The part that makes this all work. For this, the Ubiquiti Dream Router will likely be used as the backbone that supports everything else on the network. The router doubles as a Ubiquiti console appliance so a secondary Ubiquiti console device is not needed. The software this comes with will allow for a built in firewall, VPN, and camera function.**
 
 ### Storage
 
