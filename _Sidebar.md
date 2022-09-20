@@ -1,3 +1,8 @@
+# Welcome!
+* [Home][topichomecode]
+
+[topichomecode]: https://github.com/nicholaslamon/CNCS_Capstone
+
 # Implementation (CCC412)
 * [Sprint 1][s1]
 * [Sprint 2][s2]
