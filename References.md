@@ -1,7 +1,7 @@
 
 |  | References |
 | - | ------------- |
-| 1 | Alam, Mohammad, and Biddrup Mallick. “Home.” Tips For Efficiency: Worldly Repository of Knowledge, 27 Apr. 2022, [tipsforefficiency.com/ubiquiti-security-system/.](tipsforefficiency.com/ubiquiti-security-system)
+| 1 | Alam, Mohammad, and Biddrup Mallick. “Home.” Tips For Efficiency: Worldly Repository of Knowledge, 27 Apr. 2022, tipsforefficiency.com/ubiquiti-security-system/.
   | 2 | “Building a Killer Home Security Camera Setup with the Ubiquiti UniFi Video System – First Look, Setup &amp; Configuration.” The Thoughtstuff Blog, 28 Sept. 2017, blog.thoughtstuff.co.uk/2017/09/building-a-killer-home-security-camera-setup-with-the-ubiquiti-unifi-video-system-first-look-setup-configuration/.  |
 | 3 | “Camera G3 Flex.” Ubiquiti Inc., store.ui.com/collections/unifi-protect/products/unifi-video-g3-flex-camera.
   | 4 | “Dream Router.” Ubiquiti Inc., store.ui.com/collections/unifi-network-unifi-os-consoles/products/dream-router.  
