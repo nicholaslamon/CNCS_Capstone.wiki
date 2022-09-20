@@ -1,7 +1,7 @@
 # Welcome!
 * [Home][topichomecode]
 
-[topichomecode]: https://github.com/nicholaslamon/CNCS_Capstone
+[topichomecode]: https://github.com/nicholaslamon/CNCS_Capstone/wiki
 
 # Implementation (CCC412)
 * [Sprint 1][s1]
