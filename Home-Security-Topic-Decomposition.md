@@ -25,11 +25,7 @@ Key Reader:
 
 ## Security Appliance Infrastructure
 
-**Again, Ubiquiti has some of the best in industry offerings for home use when it comes to physical security. The Ubiquiti Security Gateway and or the Ubiquiti Cloud Key Gen2 Plus are both good options. They will work well with the rest of the ecosystem and the Cloud Key Gen2 Plus has onboard storage (HDD Drive Slot).**
-
-Ubiquiti Security Gateway:
-
-![ubi security gateway](https://user-images.githubusercontent.com/70776282/191360592-55900f80-983b-48b0-9caf-d88eddd640d4.png)
+**Again, Ubiquiti has some of the best in industry offerings for home use when it comes to network security. They will work well with the rest of the ecosystem and the Cloud Key Gen2 Plus has onboard storage (HDD Drive Slot) for storing and monitoring camera footage.**
 
 Ubiquiti Cloud Key Gen2 Plus:
 
@@ -47,25 +43,19 @@ Unifi recommends using Teleport, an offspring of Wireguard, which is a standard 
 
 **It will be important to have all of the footage in once place such that it can be accessed and played with no disruptions to anything else on the network.**
 
-Plex
+Plex:
+
+![plex logo](https://user-images.githubusercontent.com/70776282/191360775-e6394a47-2152-4cef-9a19-be4332e5a3ca.png)
 
 ## Network Infrastructure
 
-**The part that makes this all work. For this, the Ubiquiti Dream Router will likely be used as the backbone that supports everything else on the network. The router doubles as a Ubiquiti console appliance so a secondary Ubiquiti console device is not needed. The software this comes with will allow for a built in firewall, VPN, and camera function.**
-
-### Storage
-
-NAS
-
-Data Server
-
-Cloud Storage
-
-Ubiquiti Security Gateway Storage
+**The part that makes this all work. For this, the Ubiquiti Dream Machine Router will likely be used as the backbone that supports everything else on the network. The router doubles as a Ubiquiti console appliance so a secondary Ubiquiti console device is not needed. The software that the Dream Machine comes with will allow for a built-in firewall, VPN, routing, and camera functionality.**
 
 ### Routing and Switching
 
-Ubiquiti Dream Router
+Ubiquiti Dream Machine Router:
+
+![ubi dream machine](https://user-images.githubusercontent.com/70776282/191361473-bfaea274-cc07-4c61-93b0-4650f5d89d00.png)
 
 ### Firewall
 
