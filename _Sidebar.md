@@ -1,5 +1,4 @@
 # Implementation (CCC412)
-* [Home][caphome]
 * [Sprint 1][s1]
 * [Sprint 2][s2]
 * [Sprint 3][s3]
@@ -11,11 +10,11 @@
 [s3]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-3
 [s4]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-4
 [capdemo]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Capstone-Demo
-[caphome]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Home-Security-Topic-Decomposition
 
 # Design (CCC410)
 * [Topic Ideas][home1]
 * [Design Project 1][dp1]
+* [Topic Decomposition][caphome]
 * [Design Project 2][dp2]
 * [Weekly Notes and Reflections][weekly]
 * [Capstone Topic][home1]
@@ -24,6 +23,7 @@
 [dp1]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Project-Idea-1
 [dp2]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Project-Idea-2
 [weekly]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Weekly-Notes-and-Reflections
+[caphome]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Home-Security-Topic-Decomposition
 
 # References 
 * [References][ref]
