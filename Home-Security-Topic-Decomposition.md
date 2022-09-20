@@ -2,6 +2,8 @@ The following is a break-down of the topic
 
 # Mind Map
 
+![image](https://user-images.githubusercontent.com/70775749/191384673-2d29bb4e-dbb1-4f45-b032-e5d157c56f3f.png)
+
 # Outline
 
 ## Security Appliances
