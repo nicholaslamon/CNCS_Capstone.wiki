@@ -29,9 +29,11 @@ Key Reader:
 
 Ubiquiti Security Gateway:
 
+![ubi security gateway](https://user-images.githubusercontent.com/70776282/191360592-55900f80-983b-48b0-9caf-d88eddd640d4.png)
 
 Ubiquiti Cloud Key Gen2 Plus:
 
+![ubi uckg2](https://user-images.githubusercontent.com/70776282/191360605-c6a9d66f-cc7e-48bb-98e4-f588aa4bce3a.png)
 
 ## Remote Network Access
 
