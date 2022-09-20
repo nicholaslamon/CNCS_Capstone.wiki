@@ -8,19 +8,20 @@ The following is a break-down of the topic
 
 **Ubiquiti offers great cameras that are fairly inexpensive and will offer no conflicts with other Ubiquiti hardware/software.**
 
-Ubiquiti Cameras
+Ubiquiti Cameras:
 
-![ubi camera](https://user-images.githubusercontent.com/70776282/191358036-c11e2142-14da-41d8-8053-00b894b0cfa5.png)
+![ubi camera](https://user-images.githubusercontent.com/70776282/191358256-338af8f7-0abd-469e-8dcb-0b9ecf9fb1f8.png)
 
-Ring Cameras
 
 ## Access Controls
 
 **A smart lock, preferably by Ubiquiti would allow for seamless use on the other appliances in the ecosystem and can be centrally controlled from the Ubiquiti console.**
 
-Smart Lock
+Smart Lock (TBA from Unifi)
 
-Key FOB Access
+Key Reader
+
+![ubi key reader](https://user-images.githubusercontent.com/70776282/191359151-35e0757a-8ad4-41cf-9d36-69c6b632a07c.png)
 
 ## Security Appliance Infrastructure
 
