@@ -1,6 +1,6 @@
 # Legal Concerns and Implications
 
-## Legality - Security cameras have always been in an interesting grey area in terms of legality, as there are some “mushy” guidelines that say what one can and cannot do with cameras. You can’t hide a camera in a bathroom, but you can legally record audio of a conversation as long as one party consents. Sometimes. Owning and using security cameras in a home environment can cause some legal issues if one guest or person does not want to be on camera yet is on premises. 
+Legality - Security cameras have always been in an interesting grey area in terms of legality, as there are some “mushy” guidelines that say what one can and cannot do with cameras. You can’t hide a camera in a bathroom, but you can legally record audio of a conversation as long as one party consents. Sometimes. Owning and using security cameras in a home environment can cause some legal issues if one guest or person does not want to be on camera yet is on premises. 
 
 Another legal implication with our capstone topic is due to the fact that we are setting it up in Nick Rubera’s apartment that he rents from someone. We wanted to implement smart locks rather than the traditional key locks. This could cause issues based on what is allowed in his lease in terms of “modifications” to the property. Typically, the owner of the property must have access to the property that you are leasing in the case of them wanting to visit the property for any reason as long as they give you a 48-hour notice.
 
