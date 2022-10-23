@@ -13,7 +13,10 @@ A way to mitigate this the concern with the smart locks would be to give the pro
 ### Sources
 
 https://www.security.org/security-cameras/legality/
+
 https://recordinglaw.com/united-states-recording-laws/one-party-consent-states/vermont-recording-laws/#:~:text=Vermont%27s%20does%20not%20have%20a,private%20areas%20of%20anyone%20else.
+
 https://legislature.vermont.gov/statutes/section/13/059/02605
+
 https://victimsvoice.app/video-and-audio-surveillance-laws-vt/
 
