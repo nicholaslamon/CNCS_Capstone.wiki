@@ -1,8 +1,4 @@
-# Incident Reponse Plan
-## Overview
+# Home Security
+## Design Project 2 Sprint
 
-This topic is important due to the implications that threat actors carry in today's cyber landscape. Ransomware has become a several billion dollar business globally, and it impacts businesses of every size. The purpose of a Incident Response plan is to a crisis plan in place so that when a network starts to become compromised, no one is running around with their head cut off.
-
-## Description
-
-Working on this topic, we would reach out to the various branches of Champlain to understand a few key things: the location of certain PII data, the overall network structure on the Champlain campus, and who has access to what. Once that knowledge is known (as much as a student can know), we will then start determining the best course of action when certain indicators of compromise (IOCs) present themselves.
+This last section of the semester is focused on finalizing the plans for our home security project. This includes getting funding and refining documents that we made for the first sprint. Here is a link to our [milestone page.](https://github.com/nicholaslamon/CNCS_Capstone/milestone/2).
