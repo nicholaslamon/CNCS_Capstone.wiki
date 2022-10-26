@@ -1,7 +1,8 @@
 # Home Security
 ## Design Project 2 Sprint
 
-This last section of the semester is focused on finalizing the plans for our home security project. This includes getting funding and refining documents that we made for the first sprint. Here is a link to our [milestone page](https://github.com/nicholaslamon/CNCS_Capstone/milestone/2).
+We have decided to stick with the Home security project as we continue to build up momentum.
+This last section of the semester is focused on finalizing the plans for our home security project. This includes getting funding and refining documents that we made for the first sprint. Here is a link to our [milestone page](https://github.com/nicholaslamon/CNCS_Capstone/milestone/2). The goal of this last preparation sprint is to finalize all of our plans and be ready to actually execute the project. 
 
 ## Tasks
 
