@@ -8,6 +8,7 @@ This last section of the semester is focused on finalizing the plans for our hom
 Week 1 - 2
 * Refine Hardware list
 * Find out exactly how much funding we need to complete the project
+
 Week 2 - 3
 
 * Go through the process of requesting funding
