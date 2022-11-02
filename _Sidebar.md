@@ -27,7 +27,7 @@
 
 [home1]: https://github.com/nicholaslamon/CNCS_Capstone
 [dp1]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Project-Idea-1
-[dp2]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Project-Idea-2
+[dp2]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Design-Project-2
 [weekly]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Weekly-Notes-and-Reflections
 [caphome]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Home-Security-Topic-Decomposition
 [cipro1]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Concerns-&-Implications---Project-1
