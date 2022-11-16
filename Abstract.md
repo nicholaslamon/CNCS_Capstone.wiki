@@ -1,1 +1,1 @@
-t
+Physical security is just as important as cybersecurity. Even a network/site that follows the best cybersecurity practices is not protected if the door to the server room is unlocked and wide open. The creation of a proper physical security plan along with the technology stack to support those physical security appliances is crucial. This capstone project examines the importance of physical security and how it relates to cybersecurity by creating an example physical security plan that can be scaled and deployed to a number of various sites.
