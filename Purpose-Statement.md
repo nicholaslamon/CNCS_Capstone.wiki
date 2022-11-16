@@ -1,1 +1,1 @@
-t
+The purpose of this capstone project is to blend both physical security and cybersecurity together as the topic of physical security was not covered during our time at Champlain College. Those topics are important to look at in a a pair because if a threat actor can walk right into your server room, your cybersecurity measures mean nothing.
