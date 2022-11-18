@@ -22,4 +22,4 @@ Week 4
 
 ## Demo
 
-https://drive.google.com/file/d/17R7nh9obCNA0wVib08ftpuBFJx7pSt__/view?usp=share_link
+https://drive.google.com/file/d/17R7nh9obCNA0wVib08ftpuBFJx7pSt__/view?usp=sharing
