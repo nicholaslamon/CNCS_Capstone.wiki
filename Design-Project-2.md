@@ -24,4 +24,4 @@ Week 4
 
 https://drive.google.com/file/d/17R7nh9obCNA0wVib08ftpuBFJx7pSt__/view?usp=sharing
 
-![Uploading image.png…]()
+![20221118_143351](https://user-images.githubusercontent.com/70776282/202787963-453a78c8-71c0-46cf-be00-3a3644b856fc.jpg)
