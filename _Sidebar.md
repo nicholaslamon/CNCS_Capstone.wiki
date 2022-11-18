@@ -25,6 +25,9 @@
 * [Concerns & Implications 2][cipro2]
 * [Weekly Notes and Reflections][weekly]
 * [Capstone Topic][home1]
+* [Abstract][abs]
+* [Problem Statement][prob]
+* [Purpose Statement][purp]
 
 [home1]: https://github.com/nicholaslamon/CNCS_Capstone
 [dp1]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Project-Idea-1
@@ -33,6 +36,9 @@
 [caphome]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Home-Security-Topic-Decomposition
 [cipro1]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Concerns-&-Implications---Project-1
 [cipro2]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Concerns-and-Implications-2
+[abs]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Abstract
+[prob]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Problem-Research-Statement
+[purp]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Purpose-Statement
 
 # References 
 * [References][ref]
