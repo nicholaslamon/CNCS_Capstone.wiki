@@ -19,3 +19,7 @@ Week 2 - 3
 Week 4
 
 * Revise the current floor/security plan. We want to get more accurate measurements of the space to better prepare for mounting cameras and other security hardware such as smart locks and alarms.
+
+## Demo
+
+https://drive.google.com/file/d/17R7nh9obCNA0wVib08ftpuBFJx7pSt__/view?usp=share_link
