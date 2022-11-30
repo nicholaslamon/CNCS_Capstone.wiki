@@ -3,6 +3,9 @@
 ## Notes
 
 ## Tasks For This Sprint
+* Setup cameras
+* Link camera feeds to NAS
+* Setup remote NAS access
 
 # Progress Report - Week 1
 
