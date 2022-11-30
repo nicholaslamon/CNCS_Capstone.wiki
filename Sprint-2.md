@@ -3,6 +3,8 @@
 ## Notes
 
 ## Tasks For This Sprint
+* Configure networking/segmentation
+* Configure VPN access
 
 # Progress Report - Week 1
 
