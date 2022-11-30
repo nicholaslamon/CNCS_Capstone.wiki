@@ -15,7 +15,7 @@
 [s2]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-2
 [s3]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-3
 [s4]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-4
-[de]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Dependencies
+[dep]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Dependencies
 [capdemo]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Capstone-Demo
 
 # Design (CCC410)
