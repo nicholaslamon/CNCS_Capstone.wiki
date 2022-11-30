@@ -3,6 +3,9 @@
 ## Notes
 
 ## Tasks For This Sprint
+* Ensure everything works
+* Troubleshoot any issues
+* Prepare for showcase
 
 # Progress Report - Week 1
 
