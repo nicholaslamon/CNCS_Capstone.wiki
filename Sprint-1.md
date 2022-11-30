@@ -3,6 +3,9 @@
 ## Notes
 
 ## Tasks For This Sprint
+* Determine camera vendor
+* Physically setup Dream Router
+* Get router cabled up with ISP modem
 
 # Progress Report - Week 1
 
