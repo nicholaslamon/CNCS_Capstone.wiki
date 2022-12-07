@@ -31,6 +31,8 @@
 * [Problem Statement][prob]
 * [Purpose Statement][purp]
 * [Accomplishments][accom]
+* [][]
+*[Final Demonstration][finald]
 
 [home1]: https://github.com/nicholaslamon/CNCS_Capstone
 [dp1]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Project-Idea-1
@@ -43,6 +45,7 @@
 [prob]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Problem-Research-Statement
 [purp]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Purpose-Statement
 [accom]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Accomplishments
+[finald]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Final-Demo
 
 # References 
 * [References][ref]
