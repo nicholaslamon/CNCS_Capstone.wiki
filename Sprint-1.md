@@ -6,6 +6,7 @@
 * Determine camera vendor
 * Physically setup Dream Router
 * Get router cabled up with ISP modem
+* Create central Unifi account for device setup
 
 # Progress Report - Week 1
 
