@@ -5,6 +5,7 @@
 ## Tasks For This Sprint
 * Configure networking/segmentation
 * Configure VPN access
+* Make NAS accessible remotely on the network
 
 # Progress Report - Week 1
 
