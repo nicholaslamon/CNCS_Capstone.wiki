@@ -5,6 +5,7 @@
 ## Tasks For This Sprint
 * Setup cameras
 * Link camera feeds to NAS
+* Test video accessibility (locally and remotely)
 
 # Progress Report - Week 1
 
