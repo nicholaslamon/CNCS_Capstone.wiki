@@ -3,7 +3,8 @@
 ## Notes
 
 ## Tasks For This Sprint
-* Ensure everything works
+* Ensure everything works\
+* Add redundant storage method (likely a cloud solution)
 * Troubleshoot any issues
 * Prepare for showcase
 
