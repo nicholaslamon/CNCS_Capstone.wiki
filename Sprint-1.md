@@ -3,6 +3,7 @@
 ## Notes
 
 **Deliverable Statement**
+
 The main purpose of this sprint it to procure the camera(s) that we will use for this project and to get the Unifi router up and running.
 
 ## Tasks For This Sprint
