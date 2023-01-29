@@ -16,6 +16,12 @@ The main purpose of this sprint it to procure the camera(s) that we will use for
 
 # Progress Report - Week 1
 
+## Nick L. Report
+
+## Nick R. Report
+
+## Kyle W. Report
+
 # Progress Report - Week 2
 
 # Progress Report - Week 3
