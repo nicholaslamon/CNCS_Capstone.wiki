@@ -18,7 +18,7 @@ The main purpose of this sprint it to procure the camera(s) that we will use for
 
 Nick L. Report
 
-[Nick R. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Nick-R-Report)
+**[Nick R. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Nick-R-Report)**
 
 Kyle W. Report
 
