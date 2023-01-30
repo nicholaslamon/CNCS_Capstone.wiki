@@ -16,7 +16,7 @@ The main purpose of this sprint it to procure the camera(s) that we will use for
 
 # Progress Report - Week 1
 
-Nick L. Report
+**[Nick L. Report]()**
 
 **[Nick R. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Nick-R-Report)**
 
