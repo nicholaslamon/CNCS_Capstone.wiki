@@ -15,11 +15,11 @@ The main purpose of this sprint it to procure the camera(s) that we will use for
 * Assign Roles (leader, ex..)
 
 ## Weekly Reflection
-**[Nick L. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Nick-L.-Report-Week-2)**
+**[Nick L. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Nick-L.-Weekly-Reflection)**
 
-**[Nick R. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Nick-R.-Report-Week-2)**
+**[Nick R. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Nick-R.-Weekly-Reflection)**
 
-**[Kyle W. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Kyle-W.-Report-Week-2)**
+**[Kyle W. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Kyle-W.-Weekly-Reflection)**
 
 # Progress Report - Week 1
 
