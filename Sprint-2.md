@@ -7,11 +7,14 @@
 * Configure VPN access
 * Make NAS accessible remotely on the network
 
-# Progress Report - Week 1
+## Weekly Reflection
+**[Nick L. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Nick-L.-Weekly-Reflection)**
 
-# Progress Report - Week 2
+**[Nick R. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Nick-R.-Weekly-Reflection)**
 
-# Progress Report - Week 3
+**[Kyle W. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Kyle-W.-Weekly-Reflection)**
+
+# Progress Report
 
 # Demonstration
 
