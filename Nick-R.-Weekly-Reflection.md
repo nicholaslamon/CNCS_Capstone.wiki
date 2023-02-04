@@ -4,7 +4,6 @@ This week we setup the dream router and got it online via my ISP's modem. We als
 
 [Back to Sprint 1.](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1)
 
-(I rearranged the wiki, which is why my name is listed as the last person to edit this page. - Nick L.)
 
 # Week 3
 
