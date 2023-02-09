@@ -6,6 +6,7 @@
 * Setup cameras
 * Link camera feeds to NAS
 * Test video accessibility (locally and remotely)
+* Continue working on guide
 
 ## Weekly Reflection
 **[Nick L. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Nick-L.-Weekly-Reflection)**
