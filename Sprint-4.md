@@ -7,6 +7,7 @@
 * Add redundant storage method (likely a cloud solution)
 * Troubleshoot any issues
 * Prepare for showcase
+* Refine guide
 
 ## Weekly Reflection
 **[Nick L. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Nick-L.-Weekly-Reflection)**
