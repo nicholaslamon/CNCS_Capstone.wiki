@@ -6,6 +6,7 @@
 * Configure networking/segmentation
 * Configure VPN access
 * Make NAS accessible remotely on the network
+* Outline how we want the guide to be laid out
 
 ## Weekly Reflection
 **[Nick L. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Nick-L.-Weekly-Reflection)**
