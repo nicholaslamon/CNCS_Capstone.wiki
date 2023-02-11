@@ -8,3 +8,8 @@ This week we setup the dream router and got it online via my ISP's modem. We als
 # Week 3
 
 This week I was able to get all of the accounts for my teammates provisioned in the Unifi console. This allows them to get remote configuration access to the gateway. There were no real issues encountered for me this week, as the account provision process was fairly straightforward. A good note though is that the "invite" recipient needs to have a Unifi account to access the console. This is somewhat annoying as I am starting to notice and Apple like ecosystem thing going on with Unifi.
+
+
+# Week 4
+
+This week I was able to research how the Unifi Teleport VPN works and some use cases for our project involving that VPN solution. I was able to determine how it works and how it will apply within out environment. Setting up the VPN is one of my tasks for next sprint and it should not be super complex as I have done research on how to get it up and running.
