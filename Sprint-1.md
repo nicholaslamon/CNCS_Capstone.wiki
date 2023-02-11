@@ -21,8 +21,4 @@ The main purpose of this sprint it to procure the camera(s) that we will use for
 
 **[Kyle W. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Kyle-W.-Weekly-Reflection)**
 
-# Progress Report
-
 # Demonstration
-
-# Reflection
