@@ -15,8 +15,4 @@
 
 **[Kyle W. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Kyle-W.-Weekly-Reflection)**
 
-# Progress Report
-
 # Demonstration
-
-# Reflection
