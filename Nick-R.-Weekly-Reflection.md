@@ -2,8 +2,6 @@
 
 This week we setup the dream router and got it online via my ISP's modem. We also got the main Unifi admin account made so setup could be completed. An issue we ran into was the router not showing up right away when the Unifi app scans for nearby devices. This was fixed by doing a pass-through with my cable modem and the PC used to setup the router.
 
-[Back to Sprint 1.](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1)
-
 
 # Week 3
 
@@ -13,3 +11,6 @@ This week I was able to get all of the accounts for my teammates provisioned in 
 # Week 4
 
 This week I was able to research how the Unifi Teleport VPN works and some use cases for our project involving that VPN solution. I was able to determine how it works and how it will apply within out environment. Setting up the VPN is one of my tasks for next sprint and it should not be super complex as I have done research on how to get it up and running.
+
+
+[Back to Sprint 1.](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1)
