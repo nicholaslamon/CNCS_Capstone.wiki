@@ -1,8 +1,5 @@
-# Kickoff Meeting Notes
 
-## Notes
-
-**Deliverable Statement**
+# **Deliverable Statement**
 
 The main purpose of this sprint it to procure the camera(s) that we will use for this project and to get the Unifi router up and running.
 
@@ -14,7 +11,7 @@ The main purpose of this sprint it to procure the camera(s) that we will use for
 
 * Assign Roles (leader, ex..)
 
-## Weekly Reflection
+# Weekly Reflection
 **[Nick L. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Nick-L.-Weekly-Reflection)**
 
 **[Nick R. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Nick-R.-Weekly-Reflection)**
@@ -22,3 +19,4 @@ The main purpose of this sprint it to procure the camera(s) that we will use for
 **[Kyle W. Report](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Kyle-W.-Weekly-Reflection)**
 
 # Demonstration
+[References](https://github.com/nicholaslamon/CNCS_Capstone/wiki/References)
