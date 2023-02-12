@@ -6,4 +6,8 @@ This week was good. We got the initial setup of the router done: plugging it in,
 
 This week we worked on provisioning accounts for all of us. The remote access to the Unifi console is actually pretty cool. I've never had access to a router where I can remotely change the settings on it, let alone see all of the data that Unifi connects. While I was poking around in the console, I saw that there was a section to limit access from entire countries. COUNTRIES. If we wanted to denying in and outbound connections to, let's say, Slovenia, we could. At the click of a button. I'm excited to move forward with our project and play around a bit more in this console.
 
+# Week 4
+
+My focus this week was thinking about the guide we want to build as well as digging deeper into the security protocols that the UDM has baked into it. For the guide, I decided that next sprint we are going to work as a group to plan out what we are doing and then spend sprint 3 doing the bulk of the development of the guide. That leaves us with sprint 4 to tidy it up and get opinions from both technical and non-technical people on the layout. As for the UDM protocols, well, it's covered in our demo but at a high level, there are a lot of one-click solutions to securing the network. I'm excited to get some more devices on it and continue playing with it.
+
 [Back to Sprint 1.](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1)
