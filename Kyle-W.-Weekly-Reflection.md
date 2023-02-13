@@ -12,5 +12,5 @@ This week it was my job to research and look into getting a camera that we can u
 
 # Week 4
 
-*Reflection
+#Reflection
 This week was the final week for sprint 4. As a result, we spent the majority of our time getting our bearings together for our demonstration video. In the video we covered what we had spent the sprint on, covering everything from the initial setup process of the router, to creating unfi accounts and getting the VPN set up. We now have connectivity with the VPN so that Nick L and I caned tunnel into Nick R's network and access the router remotely. I spent the majority of my time over these last two weeks figuring out how to get the camera situation to work. There isn't much documentation on the internet for our exact use case, however I have stumbled across tow different services that might be helpful. Once is called Zone minder, which markets itself as an all-in-one solution for home security cameras and viewing, while another service, called shinobi is an alternative. Overall, I think we will actually need to try these different applications before we ultimately find one that works best for us. This will be the largest and most important part in sprint 2.
