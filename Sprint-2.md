@@ -1,4 +1,5 @@
-# Kickoff Meeting Notes
+# Deliverable statement
+The purpose of this sprint is to begin assembling the infrastructure which we have been working on in different segments. We want to bring the network together into a functioning state where the NAS can be accessed over the VPN, and the network is properly segmented. We also aim to have a complete documentation for the VPN configuration and the NAS configuration, as well as connection process.
 
 ## Notes
 
