@@ -13,4 +13,6 @@ This week I was able to get all of the accounts for my teammates provisioned in 
 This week I was able to research how the Unifi Teleport VPN works and some use cases for our project involving that VPN solution. I was able to determine how it works and how it will apply within out environment. Setting up the VPN is one of my tasks for next sprint and it should not be super complex as I have done research on how to get it up and running.
 
 
-[Back to Sprint 1.](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1)
+# Week 5
+
+This week I was able to get all network segmentation done for the network. This consisted of me creating a DMZ and pushing out some firewall rules for traffic between the DMZ and the LAN network. I was also able to get Unifi Teleport (VPN) setup so that remote network access and configuration can be made.
