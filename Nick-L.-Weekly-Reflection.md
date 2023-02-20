@@ -10,4 +10,8 @@ This week we worked on provisioning accounts for all of us. The remote access to
 
 My focus this week was thinking about the guide we want to build as well as digging deeper into the security protocols that the UDM has baked into it. For the guide, I decided that next sprint we are going to work as a group to plan out what we are doing and then spend sprint 3 doing the bulk of the development of the guide. That leaves us with sprint 4 to tidy it up and get opinions from both technical and non-technical people on the layout. As for the UDM protocols, well, it's covered in our demo but at a high level, there are a lot of one-click solutions to securing the network. I'm excited to get some more devices on it and continue playing with it.
 
+
+# Week 5
+
+This week, I spent my time researching the VPN client for Unifi as well as more time spent in the console. It's been a busy week for me, so I didn't have a ton of bandwidth, however I am learning a lot about the UDM infrastructure and how we are going to continue to expand our network as the weeks move on. I also spent quite a bit of my downtime thinking about our guide and how I want it to be targeted. The goal of it is so that semi technical people and folks who are interested in tech can follow along, not just people who already understand how to build a home lab.
 [Back to Sprint 1.](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1)
