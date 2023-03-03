@@ -20,3 +20,7 @@ This week I was able to get all network segmentation done for the network. This 
 # Week 6
 
 This week was somewhat light for me (capstone-wise). I mainly assisted my teammates with their part of this sprint and did some research on my own for how we can best implement our NAS solution on our network and how we can most efficiently make our guide.
+
+# Week 7
+
+This week I was able to work with my teammates to get our NAS setup on the segmented network. Now that this is setup and accessible, the Plex media server and NAS are reachable from inside the network and remotely via VPN.
