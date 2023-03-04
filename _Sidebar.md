@@ -10,6 +10,7 @@
 * [Sprint 4][s4]
 * [Dependencies][dep] 
 * [Capstone Demonstration][capdemo]
+* [Home Lab Guide][hlg]
 
 [s1]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1
 [s2]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-2
@@ -17,6 +18,7 @@
 [s4]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-4
 [dep]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Dependencies
 [capdemo]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Capstone-Demo
+[hlg]: https://github.com/nicholaslamon/CNCS_Capstone/wiki/Design-Documentation
 
 # Design (CCC410)
 * [Topic Ideas][home1]
