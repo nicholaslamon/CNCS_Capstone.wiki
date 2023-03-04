@@ -6,18 +6,24 @@ Brought to you by Nick Lamon, Kyle Webster and Nick Rubera.
 
 ## Network
 
+* Basic network understanding
 * Unifi Dream Machine
 * Network Segmentation
 * Network Traffic
 
 ## Network Attached Storage
 
+* What is a NAS
+* What can you do with a NAS
 * RaspberryPI 
 * Plex
 
 ## Camera
 
+* Why security cameras are important
+* Placement of security cameras
 * PI camera vs traditional camera solution (Arlo)
+* Motion tracking?
 
 ## Virtual Private Network
 
@@ -25,5 +31,12 @@ Brought to you by Nick Lamon, Kyle Webster and Nick Rubera.
 
 ## Wireless Access Point
 
+* Network range
+* Heat Map/Site Survey discussion
 * Expandability
 * Unifi WAP
+
+## Redundancy
+
+* The importance of redundancy
+* Ways to implement redundancy (storage)
