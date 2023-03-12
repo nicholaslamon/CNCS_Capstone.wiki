@@ -24,3 +24,7 @@ This week was somewhat light for me (capstone-wise). I mainly assisted my teamma
 # Week 7
 
 This week I was able to work with my teammates to get our NAS setup on the segmented network. Now that this is setup and accessible, the Plex media server and NAS are reachable from inside the network and remotely via VPN.
+
+# Week 8
+
+This week I continued some work on the guide portion of the project. I had a busy week outside of this project so I didn't get done as much as I had hoped.
