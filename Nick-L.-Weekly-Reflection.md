@@ -14,4 +14,21 @@ My focus this week was thinking about the guide we want to build as well as digg
 # Week 5
 
 This week, I spent my time researching the VPN client for Unifi as well as more time spent in the console. It's been a busy week for me, so I didn't have a ton of bandwidth, however I am learning a lot about the UDM infrastructure and how we are going to continue to expand our network as the weeks move on. I also spent quite a bit of my downtime thinking about our guide and how I want it to be targeted. The goal of it is so that semi technical people and folks who are interested in tech can follow along, not just people who already understand how to build a home lab.
+
+# Week 6
+
+This week, I met with the group to talk about what we were going to do to move forward. I am focusing on assisting where possible as well as looking forward with the guide and seeing how that is going to be developed across this sprint. I'm excited to have everything up and running soon, and being able to have more and more to show off each week.
+
+# Week 7
+
+This week was an organization week for us, divvying up tasks and doing research on the Pi Camera. I also spent time this week starting my preliminary research for the guide, and looking back at past classes and assignments as references for what we want to include in our guide.
+
+# Week 8
+
+Sprint 3 started this week and it's full power ahead. I was doing more research this week as well as coordinating with the lads on how we want to move forward. I also spent time this week talking with some of my external connections for their thoughts on the guide and how it should be laid out. I'm getting a good idea of how this needs to be formatted and am excited to start working on it.
+
+# Week 9
+
+This week was spring break... don't have much more to say than that.
+
 [Back to Sprint 1.](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1)
