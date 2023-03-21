@@ -28,3 +28,7 @@ This week I was able to work with my teammates to get our NAS setup on the segme
 # Week 8
 
 This week I continued some work on the guide portion of the project. I had a busy week outside of this project so I didn't get done as much as I had hoped.
+
+# Week 9
+
+This was spring break and I did not work on this project during that week.
