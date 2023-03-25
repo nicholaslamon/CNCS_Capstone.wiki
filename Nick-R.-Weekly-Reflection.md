@@ -32,3 +32,7 @@ This week I continued some work on the guide portion of the project. I had a bus
 # Week 9
 
 This was spring break and I did not work on this project during that week.
+
+# Week 10
+
+This week I mostly worked with Kyle to get the Pi camera up and running.
