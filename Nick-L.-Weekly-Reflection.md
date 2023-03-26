@@ -31,4 +31,8 @@ Sprint 3 started this week and it's full power ahead. I was doing more research 
 
 This week was spring break... don't have much more to say than that.
 
+# Week 10
+
+This week was mostly planning. I worked alongside Nick and Kyle on the camera deployment as well as feed accessability. The guide is backseated this week and will be updated next week.
+
 [Back to Sprint 1.](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1)
