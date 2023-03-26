@@ -6,7 +6,7 @@ Brought to you by Nick Lamon, Kyle Webster and Nick Rubera.
 
 ## Network
 
-* Basic network understanding
+*** Basic network understanding**
 
 Computer networking refers to the communication between two or more devices that are connected to each other through a medium, such as cables or wireless signals. It is the basis for all modern communication, from email and social media to online gaming and video streaming. The goal of computer networking is to allow devices to exchange information and resources in a seamless and efficient manner.
 
