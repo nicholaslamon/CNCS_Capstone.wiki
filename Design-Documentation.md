@@ -19,6 +19,7 @@ Computer networks can be categorized based on their size and scope. Local Area N
 Computer networking also involves protocols, or sets of rules and standards that dictate how devices communicate with each other. The most widely used protocol on the internet is the Transmission Control Protocol/Internet Protocol (TCP/IP).
 
 * Unifi Dream Machine
+
 The Unifi Dream Machine is a compact all-in-one network device designed for small to medium-sized businesses or advanced home users who want a simple and unified solution for managing their network. It combines several networking functionalities into one device, including a router, switch, firewall, and access point.
 
 At its core, the Unifi Dream Machine is a router that connects your devices to the internet and manages traffic between them. It has four Gigabit Ethernet ports for wired connections, and also supports Wi-Fi with its built-in access point, which provides fast and reliable wireless connectivity for devices in your network.
