@@ -6,7 +6,7 @@ Brought to you by Nick Lamon, Kyle Webster and Nick Rubera.
 
 ## Network
 
-* Basic network understanding
+### Basic network understanding
 
 Computer networking refers to the communication between two or more devices that are connected to each other through a medium, such as cables or wireless signals. It is the basis for all modern communication, from email and social media to online gaming and video streaming. The goal of computer networking is to allow devices to exchange information and resources in a seamless and efficient manner.
 
@@ -18,7 +18,7 @@ Computer networks can be categorized based on their size and scope. Local Area N
 
 Computer networking also involves protocols, or sets of rules and standards that dictate how devices communicate with each other. The most widely used protocol on the internet is the Transmission Control Protocol/Internet Protocol (TCP/IP).
 
-* Unifi Dream Machine
+### Unifi Dream Machine
 
 The Unifi Dream Machine is a compact all-in-one network device designed for small to medium-sized businesses or advanced home users who want a simple and unified solution for managing their network. It combines several networking functionalities into one device, including a router, switch, firewall, and access point.
 
@@ -30,7 +30,7 @@ Another important feature of the Unifi Dream Machine is its network management c
 
 Overall, the Unifi Dream Machine is a powerful and versatile networking device that provides a simple and unified solution for managing your network. It combines multiple network functionalities into a single device, making it an excellent choice for businesses or advanced home users who want a streamlined and secure network management solution.
 
-* Network Segmentation
+### Network Segmentation
 
 Network segmentation is the process of dividing a computer network into smaller, isolated subnetworks, known as segments or subnets. Each segment contains a subset of devices that have a common set of security requirements and communication needs.
 
@@ -42,7 +42,7 @@ Network segmentation also allows administrators to apply more granular security 
 
 In addition to security benefits, network segmentation can also improve network performance and reduce congestion. By separating devices into smaller segments, traffic can be better managed, reducing the likelihood of network congestion and improving overall network performance.
 
-* Network Traffic
+### Network Traffic
 
 Network traffic refers to the data that flows between devices on a computer network. It can be classified into two broad categories: local traffic and external traffic.
 
@@ -56,12 +56,26 @@ Network traffic can be monitored and analyzed using specialized tools known as n
 
 Overall, network traffic is a critical aspect of computer networking, as it enables devices to communicate and exchange information with each other. Understanding and managing network traffic is an important part of maintaining the performance, security, and reliability of a computer network.
 
+***
+
 ## Network Attached Storage
 
-* What is a NAS
-* What can you do with a NAS
-* RaspberryPI 
-* Plex
+### What is a NAS
+
+A NAS, or Network-Attached Storage, is a way to store information, or data, on a network that isn't directly attached to a workstation. Devices such as a laptop or desktop come with their own storage solutions in the forms of Hard Disk Drives (HDDs) or Solid State Drives (SSDs), to name a few. A NAS is a device that only has data-storage capabilities, unlike a normal computer which can run programs and be interacted with on a more robust level.
+
+Typically, a NAS is accessed via a computer's default file exploration solution, like File Explorer for Windows. There is likely a a network section within the file exploration solution that will lead the user to finding the storage available on a NAS. In our case, we will be accessing our NAS via Window's File Explorer. A remote file store will look like this in File Explorer:
+
+![NAS](https://user-images.githubusercontent.com/70776282/228070485-e446a3cd-e19d-4b1d-a15c-a030061adcbf.png)
+
+
+Network-Attached Storage solutions can range from a simple Raspberry Pi (Like in our case) to large servers costing thousands of dollars, the likes of which are deployed by companies such as Google or Amazon. A NAS is relatively simple in design but can offer a wide range of services that benefit anyone using the network.
+
+### What can you do with a NAS
+A NAS can serve many purposes, from hosting a library of games or music, to storing documents a business might need multiple users to be passing around quickly. The primary benefits of a NAS lie in it's ability to
+
+### RaspberryPI 
+### Plex
 
 ## Camera
 
