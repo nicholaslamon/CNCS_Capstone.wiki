@@ -72,7 +72,9 @@ Typically, a NAS is accessed via a computer's default file exploration solution,
 Network-Attached Storage solutions can range from a simple Raspberry Pi (Like in our case) to large servers costing thousands of dollars, the likes of which are deployed by companies such as Google or Amazon. A NAS is relatively simple in design but can offer a wide range of services that benefit anyone using the network.
 
 ### What can you do with a NAS
-A NAS can serve many purposes, from hosting a library of games or music, to storing documents a business might need multiple users to be passing around quickly. The primary benefits of a NAS lie in it's ability to
+A NAS can serve many purposes, from hosting a library of games or music, to storing documents a business might need multiple users to be passing around quickly. The primary benefits of a NAS lie in it's ability to allow multiple machines in a network to access what data it's storing, thus allowing multiple users to share data much faster than just about any other method. 
+
+A NAS can also be used to host services such as an open-media server, allowing the data stored on the NAS to be accessed from anywhere in the world, provided the user has the right credentials. In our case, we are opting to use a service called Plex to enable access to a NAS remotely.
 
 ### RaspberryPI 
 ### Plex
