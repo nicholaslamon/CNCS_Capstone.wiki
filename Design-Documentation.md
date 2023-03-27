@@ -76,15 +76,27 @@ A NAS can serve many purposes, from hosting a library of games or music, to stor
 
 A NAS can also be used to host services such as an open-media server, allowing the data stored on the NAS to be accessed from anywhere in the world, provided the user has the right credentials. In our case, we are opting to use a service called Plex to enable access to a NAS remotely.
 
-### RaspberryPI 
+### RaspberryPI
+
+
 ### Plex
+
+
 
 ## Camera
 
-* Why security cameras are important
-* Placement of security cameras
-* PI camera vs traditional camera solution (Arlo)
-* Motion tracking?
+### Why security cameras are important
+While most people today assume that security cameras are only for businesses, many families are gravitating towards products like Ring cameras or Arlo cameras to secure their home. Cameras enable a property owner to have 24/7 surveillance over their property, thus ensuring that it's safe at any time. Cameras are a medium-level investment into a home security system, and most camera systems can easily be integrated into an existing network via a few button presses.
+
+Many companies like Ring or Arlo offer paid cloud solutions so that a user can store video clips on their cloud service, and be accessible anywhere any time. However, these companies require users to pay for that cloud access, which isn't always the most economically-sound option for people who want to deploy a camera solution.
+
+There are many different options of cameras that a property owner can pick from, from static non-moving cameras, to rotating cameras, from mini cameras to outdoor floodlight cameras. All of these options seek to service a purpose, finding a niche in the security world and seeking to fill that niche. Selecting cameras to fill what you need is very important, as getting a floodlight, outdoor camera for inside your front door might not be as efficient and effective as getting something that is smaller and more easily hidden.
+
+### Placement of security cameras
+The placement of security cameras matters almost as much as what type of camera you are using.
+
+### PI camera vs traditional camera solution (Arlo)
+### Motion tracking?
 
 ## Virtual Private Network
 
