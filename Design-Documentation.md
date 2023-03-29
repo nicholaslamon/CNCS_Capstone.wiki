@@ -44,6 +44,10 @@ Network segmentation also allows administrators to apply more granular security 
 
 In addition to security benefits, network segmentation can also improve network performance and reduce congestion. By separating devices into smaller segments, traffic can be better managed, reducing the likelihood of network congestion and improving overall network performance.
 
+In our case, we have segmented our personal computers from where our camera and storage are located, thus isolating different parts of the network so that they each have their own designated purpose.
+
+![Network Segmentation drawio](https://user-images.githubusercontent.com/70776282/228670714-bfc16a69-cfc2-4e18-9af2-85262db73028.png)
+
 ### Network Traffic
 
 Network traffic refers to the data that flows between devices on a computer network. It can be classified into two broad categories: local traffic and external traffic.
