@@ -95,12 +95,12 @@ There are many different options of cameras that a property owner can pick from,
 ### Placement of security cameras
 The placement of security cameras matters almost as much as what type of camera you are using.
 
-### PI camera vs traditional camera solution (Arlo)
+### PI camera vs traditional camera solution
 ### Motion tracking?
 
 ## Virtual Private Network
 
-* This is a maybe, will have to circle back
+* This is a maybe, don't know if it's needed.
 
 ## Wireless Access Point
 
