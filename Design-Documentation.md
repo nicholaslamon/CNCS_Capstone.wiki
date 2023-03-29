@@ -24,6 +24,8 @@ The Unifi Dream Machine is a compact all-in-one network device designed for smal
 
 At its core, the Unifi Dream Machine is a router that connects your devices to the internet and manages traffic between them. It has four Gigabit Ethernet ports for wired connections, and also supports Wi-Fi with its built-in access point, which provides fast and reliable wireless connectivity for devices in your network.
 
+![image](https://user-images.githubusercontent.com/70776282/228668848-77df5af4-eb1a-42f3-90cd-6be353d956cd.png)
+
 The Unifi Dream Machine also includes advanced security features, such as a built-in firewall and intrusion prevention system, which help protect your network from malicious attacks and unauthorized access. Additionally, it supports virtual private network (VPN) connections, which enable you to securely connect to your network from remote locations.
 
 Another important feature of the Unifi Dream Machine is its network management capabilities. It includes a web-based interface that allows you to configure and monitor your network from a central location. You can view real-time network traffic, manage connected devices, and set up advanced network features, such as VLANs and port forwarding.
