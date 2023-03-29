@@ -62,8 +62,6 @@ Network traffic can be monitored and analyzed using specialized tools known as n
 
 Overall, network traffic is a critical aspect of computer networking, as it enables devices to communicate and exchange information with each other. Understanding and managing network traffic is an important part of maintaining the performance, security, and reliability of a computer network.
 
-***
-
 ## Network Attached Storage
 
 ### What is a NAS
