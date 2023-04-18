@@ -100,19 +100,28 @@ There are many different options of cameras that a property owner can pick from,
 The placement of security cameras matters almost as much as what type of camera you are using. The placement of security cameras is not "one size fits all" per se. Placement is heavily dictated by what the user deems important to monitor. From a chicken coop to federal documents, the user must decided what is important. As a baseline, however, there are a few key things to consider.
 
 1. The angle of the camera. What is the field of vision that the camera has and how does that impact what it can see.
+1. Doorways. Common points of entry are often worth monitoring, as this is likely the easiest way in and out of a room.
+1. Windows. The same principles apply to windows as doorways, with the caveat that window monitoring systems such as alarms are significantly cheaper, albeit they don't provide camera data.
+
+Lastly, recognizing where data might be stored on a network might also be worth monitoring. For our network, this datastore and it's security is the top priority. As such, placing a camera that could watch both the door and where the data is stored is of paramount importance.
 
 ### PI camera vs traditional camera solution
+The choice between a Pi Camera and a traditional camera is moreso at the discretion of the user. A Pi Camera will require more of a hands-on, DIY approach while a traditional camera solution such as Eufy or Arlo will be easier and more hands-off. While there seem to be big differences between the two, at the end of the day they both serve the same purpose: to watch stuff.
 
-## Virtual Private Network
+A Pi Camera is a camera that can be attached and configured to a Raspberry Pi and has as much customizability as a Pi will allow. Seeing as how Pi development is typically open source, there are tons and tons of resources out there to allow you to do what you desire with a Pi Camera.
 
-* This is a maybe, don't know if it's needed.
+A traditional camera system will have less customizability, as you are at the whim of the product developer. Now, a lot of these cameras offer very high quality services. Things from motion tracking to human recognition, audio recording to even talking through a microphone on the camera. 
+
+Whether you choose to go with a system like Eufy or developing your own Pi Camera software, the end result should leave you satisfied regardless.
 
 ## Wireless Access Point
 
-* Network range
-* Heat Map/Site Survey discussion
-* Expandability
-* Unifi WAP
+### Network range
+
+
+### Heat Map/Site Survey discussion
+### Expandability
+### Unifi WAP
 
 ## Redundancy
 
