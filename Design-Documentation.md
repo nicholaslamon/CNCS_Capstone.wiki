@@ -97,10 +97,11 @@ Many companies like Ring or Arlo offer paid cloud solutions so that a user can s
 There are many different options of cameras that a property owner can pick from, from static non-moving cameras, to rotating cameras, from mini cameras to outdoor floodlight cameras. All of these options seek to service a purpose, finding a niche in the security world and seeking to fill that niche. Selecting cameras to fill what you need is very important, as getting a floodlight, outdoor camera for inside your front door might not be as efficient and effective as getting something that is smaller and more easily hidden.
 
 ### Placement of security cameras
-The placement of security cameras matters almost as much as what type of camera you are using.
+The placement of security cameras matters almost as much as what type of camera you are using. The placement of security cameras is not "one size fits all" per se. Placement is heavily dictated by what the user deems important to monitor. From a chicken coop to federal documents, the user must decided what is important. As a baseline, however, there are a few key things to consider.
+
+1. The angle of the camera. What is the field of vision that the camera has and how does that impact what it can see.
 
 ### PI camera vs traditional camera solution
-### Motion tracking?
 
 ## Virtual Private Network
 
