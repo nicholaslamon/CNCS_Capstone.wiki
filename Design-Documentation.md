@@ -117,13 +117,19 @@ Whether you choose to go with a system like Eufy or developing your own Pi Camer
 ## Wireless Access Point
 
 ### Network range
+Picture this: You're sitting on the couch, trying to scroll through the internet. Your phone says that you have connection, but yet the page you want still won't load; just endlessly circling. I would argue that the majority of people have experienced a similar situation as the one just described. This is because networks, specifically routers, have a certain range that they cover. In fact, there are actually many jobs in the IT field where their entire focus is designing networks to operate within a certain area. 
 
+A router's reach only extends so far, and there are programs like Ekahau's heat mapping software that allows users to view the strength of their wireless network so that they can see where it may need some help. Fortunately for us, there are a large number of solutions for boosting a network's range: Wireless access points.
 
-### Heat Map/Site Survey discussion
 ### Expandability
+Wireless access points, or WAPs, enable users to expand networks by boosting the signal that your router releases, thus expanding the range. 
+
 ### Unifi WAP
+
 
 ## Redundancy
 
-* The importance of redundancy
-* Ways to implement redundancy (storage)
+### The importance of redundancy
+
+
+### Ways to implement redundancy (storage)
