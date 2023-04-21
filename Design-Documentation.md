@@ -126,7 +126,7 @@ Wireless access points, or WAPs, enable users to expand networks by boosting the
 
 ### Unifi WAP
 
-
+# WIP
 ## Redundancy
 
 ### The importance of redundancy
