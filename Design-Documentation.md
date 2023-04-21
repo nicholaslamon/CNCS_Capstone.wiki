@@ -133,3 +133,11 @@ Wireless access points, or WAPs, enable users to expand networks by boosting the
 
 
 ### Ways to implement redundancy (storage)
+
+## Setup!
+
+### Unifi Dream Machine
+### Wireguard
+### Pi NAS / Plex
+### Pi Camera
+### Pi Camera Operation / Stream
