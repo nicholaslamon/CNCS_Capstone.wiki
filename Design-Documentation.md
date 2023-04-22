@@ -81,7 +81,10 @@ A NAS can serve many purposes, from hosting a library of games or music, to stor
 A NAS can also be used to host services such as an open-media server, allowing the data stored on the NAS to be accessed from anywhere in the world, provided the user has the right credentials. In our case, we are opting to use a service called Plex to enable access to a NAS remotely.
 
 ### RaspberryPI
+A RaspberryPI is a small, credit card sized computer designed to run 32-bit operating systems. Some of the new PIs are able to run 64-bit operating systems. While features and capability is something that varies greatly among the different models of Raspberry PI, for the purpose of this guide any model will do.
+![image](https://user-images.githubusercontent.com/70776319/233755313-6ef4860c-aaa9-42ef-892b-425b96b3ca67.png)
 
+Network Attached storage can be expensive depending on where you get it from. There are some higher end venders that charge well over $1000 for fast NAS with a high amount of storage. After a cost-benefit analysis we settled on using a Pi to make our own NAS. This would allow end users to leverage the power of free, open-source software. It would also allow the end user to customize exactly how much they want to spend on a NAS, as a PI NAS is cheap to begin with, and the user can add storage as they see fit. This allows for 1) less investment overall, and 2) more customization as well as the freedom to use any kind of drives the user wishes. In this case, we just used a simple thumb drive, as it was cheap and readily available.
 
 ### Plex
 
