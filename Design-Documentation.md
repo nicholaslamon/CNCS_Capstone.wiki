@@ -86,9 +86,15 @@ A RaspberryPI is a small, credit card sized computer designed to run 32-bit oper
 
 Network Attached storage can be expensive depending on where you get it from. There are some higher end venders that charge well over $1000 for fast NAS with a high amount of storage. After a cost-benefit analysis we settled on using a Pi to make our own NAS. This would allow end users to leverage the power of free, open-source software. It would also allow the end user to customize exactly how much they want to spend on a NAS, as a PI NAS is cheap to begin with, and the user can add storage as they see fit. This allows for 1) less investment overall, and 2) more customization as well as the freedom to use any kind of drives the user wishes. In this case, we just used a simple thumb drive, as it was cheap and readily available.
 
+The PI also has a camera module available. This makes it a great, cheap alternative to use as a security camera, as opposed to expulsive models that require a subscription to use. Since the PI is also a computer itself, the user is given a lot more options on how to set up the camera and configure it with he built in camera utility "libcamera". Again, this also affords the user great control in how the camera is to function, allowing certain times to be set, and specific actions that can be carried out such as either taking a short video clip, or a still image. The PI camera also has the ability to stream live via TCP to a different computer of the user's choice. 
+
 ### Plex
 
+A Plex Media server is exactly what it sounds like, A server that is used to host media of many different kinds. Historically speaking, Plex is mainly just used to host things like movies and tv shows, however the server can also be used to host other types of media as well, such as images, music, and documents.
+ 
+![image](https://user-images.githubusercontent.com/70776319/233766189-2b811b5f-212e-4a26-9888-0fd779e79d7c.png)
 
+For the sake of this project, we decided to use plex as a way to view our saved pictures and security footage from our PI camera. Plex was an easy choice for us because it is easy to set up, versatile, and light weight so we wouldn't have a problem running it on a PI that is also being used to host NAS software OMV (Open Media Vault). Plex also conveniently comes with a mobile app that can be used to easily access all of the footage and pictures.
 
 ## Camera
 
