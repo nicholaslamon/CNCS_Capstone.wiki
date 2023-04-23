@@ -36,3 +36,7 @@ This was spring break and I did not work on this project during that week.
 # Week 10
 
 This week I mostly worked with Kyle to get the Pi camera up and running.
+
+# Final Report
+
+I am overall very pleased with what my group was able to accomplish with this project. We were able to take a topic we were not super familiar with (physicals security) and one learn that topic and two create a great guide for someone to replicate what we did. At the start, we ran into some issues procuring the hardware we needed for this but those issues were quickly resolved. I was able to strengthen my networking skills a lot more and I now have a foundational understanding of physical security best practices.
