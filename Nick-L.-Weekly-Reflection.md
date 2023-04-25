@@ -39,6 +39,10 @@ This week was mostly planning. I worked alongside Nick and Kyle on the camera de
 
 Overall, this project went pretty well. We had a few bumps from research to personal events that impacted the timeline, however I think as a team we figured everything out and got the project done. I'm happy with the state that the project is in at the end of the semester and I'm happy with the work my teammates put in. I think this project aims to show others into the tech world without it being too "scary", and I think we were dead-on target with what we are delivering.
 
+I spent a lot of time working on the initial network design, as well as understanding how the "physical security" aspect of our project was going to be carried out. I helped Kyle briefly on the Pi Camera towards the end of our last sprint, and the vast majority of the home lab guide was laid out by me, and either written by me or edited by me. 
+
+I think I have more insight specifically on a Raspberry Pi, but overall just understanding how to communicate technical knowledge to non-technical folks. That is a skill I think a lot of people in the IT sector could greatly benefit from.
+
 In the future, I think having a more clearly defined scope and methodology would benefit projects greatly, as we were loose about some things and it impacted the flow. Furthermore, I think having a more clearly defined "team leader" would be beneficial to these types of projects, as it can get messy in that department.
 
 [Back to Sprint 1.](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1)
