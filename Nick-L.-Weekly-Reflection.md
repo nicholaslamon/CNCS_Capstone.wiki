@@ -35,4 +35,8 @@ This week was spring break... don't have much more to say than that.
 
 This week was mostly planning. I worked alongside Nick and Kyle on the camera deployment as well as feed accessability. The guide is backseated this week and will be updated next week.
 
+# Final Reflection
+
+Overall, this project went pretty well. We had a few bumps from research to personal events that impacted the timeline, however I think as a team we figured everything out and got the project done. I'm happy with the state that the project is in at the end of the semester and I'm happy with the work my teammates put in. I think this project aims to show others into the tech world without it being too "scary", and I think we were dead-on target with what we are delivering.
+
 [Back to Sprint 1.](https://github.com/nicholaslamon/CNCS_Capstone/wiki/Sprint-1)
