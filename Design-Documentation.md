@@ -176,9 +176,20 @@ If everything went well you screen should now look something like this:
 If you made it here, congratulations! you now have remote access to your Pi and are ready to proceed with the setup! To being, enter the following commands into the terminal in order:
 
 * sudo apt update && sudo apt upgrade
+
 This command is just being used to insure that the Pi is up to date.
 * sudo wget -O - https://raw.githubusercontent.com/OpneMediaVault-Plugin-Developers/installScript/master/install | sudo bash
-* 
+
+After that command is finished running, open up a web-browser on your computer and navigate to you raspberry Pi's IP address through there. An example of this would be opening google chrome and going to "http://192.168.1.4" or whatever the address of your specific Pi is. This will bring you to the web-interface of open media vault, our NAS solution of choice. On this basic webpage, which appears as follows, you will be greeted with a login screen:
+
+![sdfgfghfjh](https://user-images.githubusercontent.com/70776319/234711008-2aa24ded-fc45-4046-bf27-d11b668ec742.PNG)
+
+The default login credentials for OMV is username: admin password: openmediavault. These credentials should be used just to set up the NAS. and NOT kept as a permanent solution. We STRONGLY recommend at least changing the password for your NAS before you begin actually using it. To do this, locate the "general settings" tab on the left side of the menu and head over to the "web administrators" tab. From here you can easily set a new password for the default OMV user. Again, please make sure to use a strong password.
+
+Now that we have OMV set up, its time we add our storage device we mentioned earlier in this guide. Again, we recommend a 2tb external storage solution, however any USB storage solution will work. For this proof of concept we used a simple USB thumb drive. While we certainly don't recommend this approach, it will work. To begin using your drives, plug your device into one of the Pi's USB ports, and in the OMV web interface navigate to the "Disks" tab located under storage:
+
+![dfuygyuiohoiwxiuoA](https://user-images.githubusercontent.com/70776319/234713150-ab127e9e-c50e-4cb3-b73e-e9a1d3287504.PNG)
+
 
 ### Pi Camera Operation / Stream
 
