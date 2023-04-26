@@ -152,8 +152,14 @@ You wont need to worry about installing anything else from here, as the imager i
 ![image2](https://user-images.githubusercontent.com/70776319/234633860-24f4327a-0e43-43bd-bc70-0f38aba766e4.PNG)
 ![image3](https://user-images.githubusercontent.com/70776319/234633872-cf9b2f3a-1d3d-4130-8754-406a00403f95.PNG)
 
-We want to go with the light "headless" version of the 32bit OS because it requires the least amount of recourses to run, and should help our NAS and media server to run just a little bit faster since the Pi can now afford to dedicate more recourses to our server. The final steps for this stage are to just choose your SD card from the "storage" section of the window, and enter the advanced settings. To do this, after selecting the correct drive in the Pi imaging window, hit CTRL+SHIFT+X on you keyboard. This should cause a window to open that looks like this:
+We want to go with the light "headless" version of the 32bit OS because it requires the least amount of recourses to run, and should help our NAS and media server to run just a little bit faster since the Pi can now afford to dedicate more recourses to our server. The final steps for this stage are to just choose your SD card from the "storage" section of the window, and enter the advanced settings. To do this, after selecting the correct drive in the Pi imaging window, hit CTRL+SHIFT+X on your keyboard. This should cause a window to open that looks like this:
 ![image4](https://user-images.githubusercontent.com/70776319/234635513-442b0eee-d8ad-4f96-8a6c-bf1a2c3e5c59.PNG)
+
+From here, all you need to do is check off the "enable ssh" box and set a password for the pi user. We are doing this because I find it is easier to configure this machine using ssh to remote into the device, rather than grabbing a monitor and another keyboard. After this is done, you can close the advanced settings window and hit the "write" button.
+
+After the Pi OS is finished being written to the micro SD card, you can unplug the card from your computer and put it into the slot on the bottom of the Pi, which can be found here:
+![image](https://user-images.githubusercontent.com/70776319/234637975-46defce3-8018-4608-ba8e-ccf22c2c9fd9.png)
+
 
 
 ### Pi Camera Operation / Stream
