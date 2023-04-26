@@ -161,7 +161,19 @@ After the Pi OS is finished being written to the micro SD card, you can unplug t
 
 ![image](https://user-images.githubusercontent.com/70776319/234637975-46defce3-8018-4608-ba8e-ccf22c2c9fd9.png)
 
+Finally you can turn the Pi itself on by plugging it in, and insuring that the lights located on the Pi itself turn on. This tells you that the Pi is receiving power, and you should be good to try and connect. In order to connect to your Raspberry Pi, you are going to need the IP address of the Pi. There are multiple different ways of doing this, however we find that the easiest way is to log into your Ubiquity dream machine router, go to the devices tab, and look for the Pi. In this window the IP address of the Pi should be displayed. 
 
+Now we finally have everything we need set up to actually begin configuring our NAS and Plex server setup. From here, the first order of business is to ssh into the Pi. This can be done by opening the command prompt on your computer, and using the ssh command to connect to your Pi's IP address using the pi user that you set the password to earlier. It should look something like this:
+
+![sshcommand](https://user-images.githubusercontent.com/70776319/234640445-0bec9706-71ec-4c5f-a043-4eb411808232.PNG)
+
+To better understand what's happening here: we are using ssh to take remote control of the terminal running on our PI. In order to do this, we need an IP address to point to, and a user with permissions that will allow us into the PI itself. This is why we had you enable ssh in the previous steps, and set a password for that default pi user. You can probably tell there are some potential security issues here with ssh. We recommend using a very strong password to protect that pi account, or to make a different account altogether that isn't a default user all pi's have.
+
+If everything went well you screen should now look something like this:
+
+![jkgbofdgdfa](https://user-images.githubusercontent.com/70776319/234641592-cc702c88-7872-451b-8085-bf6e45f61db5.PNG)
+
+If you made it here, congratulations! you now have remote access to your Pi and are ready to proceed with the setup!
 
 ### Pi Camera Operation / Stream
 
