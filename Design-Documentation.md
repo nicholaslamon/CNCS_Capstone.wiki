@@ -158,6 +158,7 @@ We want to go with the light "headless" version of the 32bit OS because it requi
 From here, all you need to do is check off the "enable ssh" box and set a password for the pi user. We are doing this because I find it is easier to configure this machine using ssh to remote into the device, rather than grabbing a monitor and another keyboard. After this is done, you can close the advanced settings window and hit the "write" button.
 
 After the Pi OS is finished being written to the micro SD card, you can unplug the card from your computer and put it into the slot on the bottom of the Pi, which can be found here:
+
 ![image](https://user-images.githubusercontent.com/70776319/234637975-46defce3-8018-4608-ba8e-ccf22c2c9fd9.png)
 
 
