@@ -190,6 +190,31 @@ Now that we have OMV set up, its time we add our storage device we mentioned ear
 
 ![dfuygyuiohoiwxiuoA](https://user-images.githubusercontent.com/70776319/234713150-ab127e9e-c50e-4cb3-b73e-e9a1d3287504.PNG)
 
+If everything is in working order, you should see two different drives in this menu. That is normal, one of the drives is the micro SD card that is being used by the Pi to store the OS and OMV itself, and the other drive should be your external storage solution. Note: it is possible to use a massive micro SD card as your only drive, however we don't recommend this as it can be very expensive. Moving on, once you have determined which drive is the external device, you need to head over to the "file systems" tab located under the "disks" tab we used earlier. In this new menu you need to select the external drive and hit the "mount" button at the top of the window. Now that we have the drive mounted we need to create a share folder, which is the location in which we will store everything that we want plex and other computers to have access to.
+
+To do this, we want to head over to the "shared folders" tab on the left hand menu:
+
+![uigciusannhifvdijkox](https://user-images.githubusercontent.com/70776319/234714606-a74ba4e2-8acd-48bf-9d9a-e6490594e25a.PNG)
+
+In this new menu, we need to select the "add" option at the top left. This should bring up a window that looks like the following:
+
+![fhjkddnfLXLkgdsfgc](https://user-images.githubusercontent.com/70776319/234714777-3def4fbc-ee4c-4728-8835-5149395d3fd4.PNG)
+
+Under the "name" section you can enter whatever you want. We decided to name out share folder "homeSecurity", however it is up to you. Under the device tab you are going to want to select the USB storage device we mounted earlier. We don't recommend changing the path, just leave it as the default. Under the permissions tab, for our use case, it is ok to leave it at it's default setting. You can ignore the "comment" field. now press "save" and you should be good to go.
+
+NOTE, YOU MAY GET THE FOLLOWING ERROR:
+
+![uuuuuuuuuhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh](https://user-images.githubusercontent.com/70776319/234715472-90daff60-cf08-4e7a-a1b1-d4f9b5339e0b.PNG)
+
+This is an easy fix. Just hit "ok" and close the menu. Now you should see that a file share was still created. Please click on this new shared folder and select the "privileges" button from the top of the page. This will bring up the following window:
+
+![dfjhgkfduhgkiulsdfg](https://user-images.githubusercontent.com/70776319/234715859-2a5faee2-9b07-4d66-a25f-94b7b4fc33e0.PNG)
+
+Here all we need to do is make sure to check off the boxes for the pi user under the "Read/Write" tab. After all boxes have been selected under the relevant tab, we can close the window by hitting "save". At this juncture, everything should be set up. Now you can hit the "Apply" button at the top of the screen in the yellow box:
+
+![dsfhjsnahhxmodasdg](https://user-images.githubusercontent.com/70776319/234716235-d8f46cec-968d-4dee-bccb-13f3a19b21d0.PNG)
+
+Congratulations! Your Raspberry Pi is now functional as a NAS! Half way there! The next phase of this project will require us to turn our NAS pi into a Plex server!
 
 ### Pi Camera Operation / Stream
 
