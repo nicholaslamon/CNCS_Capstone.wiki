@@ -133,18 +133,7 @@ Picture this: You're sitting on the couch, trying to scroll through the internet
 
 A router's reach only extends so far, and there are programs like Ekahau's heat mapping software that allows users to view the strength of their wireless network so that they can see where it may need some help. Fortunately for us, there are a large number of solutions for boosting a network's range: Wireless access points.
 
-### Expandability
-Wireless access points, or WAPs, enable users to expand networks by boosting the signal that your router releases, thus expanding the range. 
-
-### Unifi WAP
-
-# WIP
-## Redundancy
-
-### The importance of redundancy
-
-
-### Ways to implement redundancy (storage)
+This is an option worth looking in to, however for the purpose of this guide, we won't be covering WAPs or their installation. (To keep things simple)
 
 ## Setup!
 
@@ -153,3 +142,5 @@ Wireless access points, or WAPs, enable users to expand networks by boosting the
 ### Pi NAS / Plex
 ### Pi Camera
 ### Pi Camera Operation / Stream
+
+Setting up the Pi Camera for streaming is quite easy. Simply open the console on the Pi
