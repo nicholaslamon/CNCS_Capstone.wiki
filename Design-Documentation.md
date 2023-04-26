@@ -173,7 +173,12 @@ If everything went well you screen should now look something like this:
 
 ![jkgbofdgdfa](https://user-images.githubusercontent.com/70776319/234641592-cc702c88-7872-451b-8085-bf6e45f61db5.PNG)
 
-If you made it here, congratulations! you now have remote access to your Pi and are ready to proceed with the setup!
+If you made it here, congratulations! you now have remote access to your Pi and are ready to proceed with the setup! To being, enter the following commands into the terminal in order:
+
+* sudo apt update && sudo apt upgrade
+This command is just being used to insure that the Pi is up to date.
+* sudo wget -O - https://raw.githubusercontent.com/OpneMediaVault-Plugin-Developers/installScript/master/install | sudo bash
+* 
 
 ### Pi Camera Operation / Stream
 
