@@ -214,7 +214,15 @@ Here all we need to do is make sure to check off the boxes for the pi user under
 
 ![dsfhjsnahhxmodasdg](https://user-images.githubusercontent.com/70776319/234716235-d8f46cec-968d-4dee-bccb-13f3a19b21d0.PNG)
 
+After your changes have been applied, we now need to enable a way for other devices and computers to connect to the NAS to being uploading data. There are two main methods here. One is NFS, and the other is SMB. There are both services that will need to be configured for our use case. NFS is used by Linux to connect to our NAS, whereas SMB is used by windows. We will need to configure both, as being able to connect on windows will make our lives easier, and we will need NFS later for our camera Pi to connect.
+
+To begin these configurations, head over to the "services" tab in your menu and select the option for SMB. The very first option you will be greeted with is the general settings tab. Under here you want to click on the bubble next to "enable". Next, look at the top of your menu and click over to the "shares" tab. Here you will need to add the share you just created. To do this, select the "add" button at the top of the window, and in the window that follows select the shared folder in the relevant box. For this project you can leave all other setting default and hit "save".
+
+To do the same for NFS, click on the "NFS" tab under the services category just like we did with SMB. Setting NFS us is virtually the same as SMB. Hit the bubble next to enable, and head over to the shares tab. Once again in the new window, select the file share from before in the appropriate box and hit save. 
+
 Congratulations! Your Raspberry Pi is now functional as a NAS! Half way there! The next phase of this project will require us to turn our NAS pi into a Plex server!
+
+We have seen some people run into a error at the last stage of setting up OMV. If this is the case, chances are the external drive you are using isn't formatted properly. We did not run into this issue, however if you are having problems please check out the following [recourse](https://youtu.be/gyMpI8csWis?t=814), and follow the instructions Worry not, its not a big deal and your drive of choice will still work.
 
 ### Pi Camera Operation / Stream
 
