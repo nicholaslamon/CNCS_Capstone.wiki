@@ -247,4 +247,20 @@ After you finish going through plex's guided setup, you are all set! enjoy your 
 
 ### Pi Camera Operation / Stream
 
-Setting up the Pi Camera for streaming is quite easy. Simply open the console on the Pi
+Setting up the Pi Camera for streaming is quite easy. We are going to use the `libcamera` package to run commands to get our camera up and working. For those familiar with Pi cameras, `libcamera` is the continutation of `raspstill` or `raspvid`. It has continuing development, more commands, and more in depth documentation.
+
+For our purposes, we are going to stream the camera to a target computer, and then watch the stream on that computer. For those wanting to dive further, there are a multitude of resources out there that document the process of setting up motion capture, automated recording, picture taking. Another area one could look into is using CRON jobs (scheduled tasks for linux-based operating systems) to setup a automated process to take pictures on the camera every so often and put them into the NAS.
+
+Back to streaming. Firstly, ensure that whatever computer this is going to be connecting to (not the Pi) has Windows Subsystem for Linux (WSL) enabled. This might require you to enable virtualization in your BIOS. For this, restart your computer. While it is rebooting, a screen will appear and at the bottom, it will say something along the lines of "Press X key to enter your BIOS settings." Press that key. Once there, we recommend using Google to find how to enable virtualization per your specific BIOS. Look for a brand name, such as MSI or ASUS and look up the BIOS for your motherboard, and enable virtualization.
+
+Once done, you can power on your machine and sign in. Now, open a command prompt via the search bar in the bottom left and once open, type in `wsl --install ubuntu`. What this does, is installs a smaller version of a Linux operating system called Ubuntu onto your host, allowing you to essentially use Linux inside of a Windows computer.
+
+Accept the prompts that come up (if they do) and once done, you can run `wsl` to load up that Ubuntu terminal. Once in Ubuntu, use `sudo apt update` and `sudo apt install vlc -y` to install the VLC media player packages. Once that is finished, you are almost ready to see your camera in action!
+
+On the Pi, run `ip a` to display your ip address information. In this output, we are looking for the address that is beneath the eth0 (if using ethernet to connect to the Pi) or wlan heading, like in the image below.
+
+![image](https://user-images.githubusercontent.com/70776282/234724626-6d330a6d-a7bc-4fee-90f1-699b3ce9aac1.png)
+
+After this, run the following command to start the stream from your Pi to your Windows computer: **COMMAND FROM TEXT FILE**. On your Windows computer, in the Ubuntu terminal, run `vlc tcp/h264://[PI IP ADDRESS]:1234`, where the Pi IP address is what you got from the `ip a` command above.
+
+This should connect your host machine to the Pi, and your camera stream should be live!
