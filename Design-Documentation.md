@@ -222,7 +222,28 @@ To do the same for NFS, click on the "NFS" tab under the services category just 
 
 Congratulations! Your Raspberry Pi is now functional as a NAS! Half way there! The next phase of this project will require us to turn our NAS pi into a Plex server!
 
-We have seen some people run into a error at the last stage of setting up OMV. If this is the case, chances are the external drive you are using isn't formatted properly. We did not run into this issue, however if you are having problems please check out the following [recourse](https://youtu.be/gyMpI8csWis?t=814), and follow the instructions Worry not, its not a big deal and your drive of choice will still work.
+We have seen some people run into a error at the last stage of setting up OMV. If this is the case, chances are the external drive you are using isn't formatted properly. We did not run into this issue, however if you are having problems please check out the following [recourse](https://youtu.be/gyMpI8csWis?t=814), and follow the instructions. Worry not, its not a big deal and your drive of choice will still work.
+
+To begin our Plex installation, head back over to your terminal and ssh back into the Pi if the connection timed out. The next step is to run the following commands:
+
+* sudo apt install apt-transport-https
+* curl https://downloads.plex.tv/plex-keys/PlexSign.key | sudo apt-key add -
+* echo deb https://dowloands.plex.tv/repo/deb public main | sudo tee /etc/apt/sources.list.d/plexmediaserver.list
+* sudo apt update
+
+All of the above commands have been used to install a new repository. This just means we can now install Plex using the apt package handler that comes with this version of Linux. If we didn't take the time of add this repository, the installation process would have been more complicated. Now that we have the appropriate repositories added, we can used the following command to actually install Plex:
+
+* sudo apt install plexmediaserver
+
+It is important to note that this installation process can take quite a while depending on your situation. At around 40% of the way through the installation process, it will pause itself and ask you a question. We recommend just using the default, which is no. After that it should be smooth sailing until the installation is complete!
+
+Once plex has finished installing, we are going to access it in much the same way we did with OMV. The next steps are to open your web browser of choice, and navigate over to you Pi's IP address once again. This time however we want to navigate specifically to the port 32400. The final address should look something like this: http://192.168.1.4:32400/web. Again, replace the IP address with whatever your Pi was assigned.
+
+This should lead you to the web interface for plex. Please note that you will need a plex account to use this service. However, the account itself is totally free, and has no payments at all to speak of unless you want to upgrade to a premium plan. This is not something we recommend, as for our use case it isn't required. Please note that plex may spin its wheels for a bit and take a while to load up for the first time. Please just allow it to run and do not interrupt its process.
+
+At this point Plex is going to walk you through the setup! Please note that it may ask you to pay. Again, this is not required, simply press the "x" at the top of that window to make it go away. You will get to a certain point through the setup phase where it will ask you if you want to be able to access your media server outside your home. If you plan on using the smartphone app to access your footage or pictures, or want to be able to log in and see the footage from anywhere using plex, you will need to enable this option by checking the box. We recommend taking the more secure route and using a VPN to access the internal network safely so you can view these things, however it is up to you if you want to go this route. It makes things a little more difficult, however since you are not hosting your plex server on the live internet it is certainly more secure.
+
+After you finish going through plex's guided setup, you are all set! enjoy your new Pi NAS/media server!
 
 ### Pi Camera Operation / Stream
 
