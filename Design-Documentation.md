@@ -257,6 +257,6 @@ Once done, you can power on your machine and sign in. Now, open a command prompt
 
 Accept the prompts that come up (if they do) and once done, you can run `wsl` to load up that Ubuntu terminal. Once in Ubuntu, use `sudo apt update` and `sudo apt install vlc -y` to install the VLC media player packages. Once that is finished, you are almost ready to see your camera in action!
 
-After this, run the following command to start the stream from your Pi to your Windows computer: **COMMAND FROM TEXT FILE**. On your Windows computer, in the Ubuntu terminal, run `vlc tcp/h264://[PI IP ADDRESS]:1234`, where the Pi IP address is what you got from the `ip a` command from the initial Pi config from above.
+After this, run the following command to start the stream from your Pi to your Windows computer: `libcamera-vid -t 0 --inline --listen -o tcp://0.0.0.0:1234`. On your Windows computer, in the Ubuntu terminal, run `vlc tcp/h264://[PI IP ADDRESS]:1234`, where the Pi IP address is what you got from the `ip a` command from the initial Pi config from above.
 
 This should connect your host machine to the Pi, and your camera stream should be live!
