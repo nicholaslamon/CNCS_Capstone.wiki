@@ -139,6 +139,17 @@ This is an option worth looking in to, however for the purpose of this guide, we
 
 ### Unifi Dream Machine
 
+* Unpack the router and plug it into a power source.
+* Connect your modem to the WAN port on the router (port right above power slot) using an Ethernet cable.
+* Connect your computer to one of the LAN ports on the router using another Ethernet cable.
+* Open a web browser and go to the default IP address of the router (usually 192.168.1.1).
+* Enter the default login credentials (username: ubnt, password: ubnt) and click "Login."
+* Follow the setup wizard to configure the basic network settings, such as the router name, Wi-Fi network name, and password.
+* Set up any additional settings you may need, such as port forwarding or a guest network.
+* Save your changes and exit the configuration page.
+* Test your network by connecting your devices to the Wi-Fi network and accessing the internet.
+* (Optional) Install the Unifi Network app to manage and monitor your network from your mobile device.
+
 ### Pi NAS / Plex
 As previously stated, setting up a Pi NAS is both easy, and cost effective. The entire process shouldn't take more than an hour or two. The first step to setting up a Pi NAS to act as both a NAS and a plex server is to ensure that you have enough storage. By default, Pi's need a micro SD card to act as their internal storage and OS drive. To begin this process, ensure that you have a micro SD card and a micro SD card reader. We recommend using at least a 32gb SD card to start. This is a good foundation to put the Pi OS on, and gives you a little head room. Of Corse, depending your use case you are going to want more storage. For this we recommend going with a 2tb external storage device. I have linked below all of the parts we recommend for this setup.
 * [External Storage we recommend](https://www.amazon.com/SAMSUNG-Resistant-Photographers-MU-PE2T0S-AM/dp/B09VLHR4JC/ref=sr_1_3?keywords=2tb%2Bssd%2Bexternal%2Bhard%2Bdrive&qid=1682523051&sr=8-3&ufe=app_do%3Aamzn1.fos.f5122f16-c3e8-4386-bf32-63e904010ad0&th=1)
