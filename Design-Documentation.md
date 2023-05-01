@@ -256,6 +256,20 @@ At this point Plex is going to walk you through the setup! Please note that it m
 
 After you finish going through plex's guided setup, you are all set! enjoy your new Pi NAS/media server!
 
+### Pi camera Setup
+
+Luckily the hardest part is over. To process of actually connecting the camera module to Raspberry Pi is not as difficult as you may think! To begin the process, we take the same first few steps we did with the NAS Pi setup. Here is a reminder:
+
+The first order of business is to insert the SD card into the reader and plug it into your computer. Depending on the situation, you may need to format the SD card. Don't worry too much about this, just allow windows to do it for you. The next step to take is to visit raspberry pi's official website [here](https://www.raspberrypi.com/software/). From this page you are going to want to install the OS imager.
+![imager](https://user-images.githubusercontent.com/70776319/234632756-2a46623a-d8ca-432e-ab2c-4fb825737c0c.PNG)
+You wont need to worry about installing anything else from here, as the imager installs with the correct image we want already. After the imager is installed, open the program and select as follows:
+![image1](https://user-images.githubusercontent.com/70776319/234633840-2dcd9cea-8ece-4309-8577-185d86759b0f.PNG)
+![image2](https://user-images.githubusercontent.com/70776319/234633860-24f4327a-0e43-43bd-bc70-0f38aba766e4.PNG)
+![image3](https://user-images.githubusercontent.com/70776319/234633872-cf9b2f3a-1d3d-4130-8754-406a00403f95.PNG)
+
+
+
+
 ### Pi Camera Operation / Stream
 
 Setting up the Pi Camera for streaming is quite easy. We are going to use the `libcamera` package to run commands to get our camera up and working. For those familiar with Pi cameras, `libcamera` is the continutation of `raspstill` or `raspvid`. It has continuing development, more commands, and more in depth documentation.
