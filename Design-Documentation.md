@@ -265,9 +265,22 @@ The first order of business is to insert the SD card into the reader and plug it
 You wont need to worry about installing anything else from here, as the imager installs with the correct image we want already. After the imager is installed, open the program and select as follows:
 ![image1](https://user-images.githubusercontent.com/70776319/234633840-2dcd9cea-8ece-4309-8577-185d86759b0f.PNG)
 ![image2](https://user-images.githubusercontent.com/70776319/234633860-24f4327a-0e43-43bd-bc70-0f38aba766e4.PNG)
-![image3](https://user-images.githubusercontent.com/70776319/234633872-cf9b2f3a-1d3d-4130-8754-406a00403f95.PNG)
 
+The only difference here is we want to install the full version of the OS, not the headless version. The camera will be a little easier to operate if we have a desktop environment. From here, allow the new micro SD card to be written to and then install it in the camera pi in the same fashion  we did earlier with the NAS pi.
 
+Now we are gong to work on installing the camera module itself into the Pi. If you still need a Pi camera module, here is the one we recommend using:
+
+* [Camera](https://www.pishop.us/product/raspberry-pi-camera-module-v2/?src=raspberrypi)
+
+To begin the installation, located the Pi camera port on the Pi's motherboard. If you are having difficulty, the port is located as follows:
+
+![picap](https://user-images.githubusercontent.com/70776319/235406229-dc19972f-3902-43ee-b496-3904cbb3bea7.PNG)
+
+You will notice the ribbon cable slot is surrounded by a black plastic tab. This large tab needs to be lifted up before the cable will fit into the slot. I used my nail to get under the lip of the tab and pull it upwards, however if you are having difficulty a tooth pick or a pair of tweezers will also work. You will know once the tab has been pulled up because it will snap out of place.
+
+After the tab has been lifted, loosely place the other end of the ribbon cable into the slot. Don't be too rough with it, it may not seem like the cable is slotted into place, however it is. Now all you need to do is push back down on the black tab until it snaps back into place. You will notice that the tab is securely holding the ribbon cable in place. Please do not tug to hard on the cable, as you may damage both the cable and the port.
+
+That's it! Below is the guide to operation
 
 
 ### Pi Camera Operation / Stream
